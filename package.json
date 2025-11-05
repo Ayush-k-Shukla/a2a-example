@@ -5,7 +5,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "agents:content-editor": "npx tsx src/agents/content-editor/index.ts"
+    "agents:content-editor": "npx tsx src/agents/content-editor/index.ts",
+    "client:content-editor": "npx tsx src/agents/content-editor/client.ts"
   },
   "keywords": [],
   "author": "",
