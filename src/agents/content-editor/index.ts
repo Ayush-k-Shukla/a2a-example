@@ -279,7 +279,7 @@ async function main() {
   const appBuilder = new A2AExpressApp(requestHandler);
   const app = appBuilder.setupRoutes(express());
 
-  const PORT = process.env.PORT || 3001;
+  const PORT = process.env.CONTENT_EDITOR_AGENT_PORT || 3001;
 
   app.listen(PORT, () => {
     console.log(
